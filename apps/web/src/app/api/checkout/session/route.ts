@@ -1,10 +1,12 @@
 import { NextResponse } from "next/server";
+import { notifyPaidOrder } from "@/lib/buyerNotify";
 import {
   findOrderBySession,
   orderPublicSummary,
   upsertPaidOrder,
 } from "@/lib/orders";
-import { getStripe } from "@/lib/stripe";
+import { downloadContents, isProductSku, isSetSku } from "@/lib/products";
+import { getStripe, siteOrigin } from "@/lib/stripe";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -53,6 +55,21 @@ export async function GET(req: Request) {
     );
   }
 
-  return NextResponse.json({ order: orderPublicSummary(order) });
+  void notifyPaidOrder(order, siteOrigin(req)).catch((err) => {
+    console.error("[checkout/session] notify failed", err);
+  });
+
+  const summary = orderPublicSummary(order);
+  const sku = summary.sku ?? undefined;
+  const fileKey = isSetSku(sku)
+    ? (order.metadata?.trackIds ?? summary.trackId ?? undefined)
+    : (summary.trackId ?? undefined);
+  return NextResponse.json({
+    order: {
+      ...summary,
+      trackIds: order.metadata?.trackIds ?? null,
+      files: isProductSku(sku) ? downloadContents(sku, fileKey) : [],
+    },
+  });
 }
-
+

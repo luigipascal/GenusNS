@@ -60,6 +60,53 @@
   color: color-mix(in oklab, var(--gns-fg) 82%, var(--gns-fg-muted));
 }
 
+.bundle {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--gns-space-4);
+  margin: 0 0 var(--gns-space-5);
+  padding: var(--gns-space-4);
+  border: 1px solid var(--gns-line-strong);
+}
+
+.bundleKicker {
+  margin: 0 0 0.4rem;
+  font-size: 0.62rem;
+  letter-spacing: 0.22em;
+}
+
+.bundle h2 {
+  margin: 0 0 0.4rem;
+  font-size: var(--gns-text-lg);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.bundle p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--gns-fg-muted);
+}
+
+.bundleBuy,
+.buy {
+  font-family: var(--gns-font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  border: 1px solid var(--gns-accent);
+  background: var(--gns-accent);
+  color: var(--gns-bg);
+  padding: 0.75rem 1.1rem;
+}
+
+.bundleBuy:disabled,
+.buy:disabled {
+  opacity: 0.55;
+}
+
 .controls {
   display: flex;
   flex-wrap: wrap;
@@ -147,6 +194,26 @@
   background: var(--gns-bg-elevated);
   border: 1px solid var(--gns-line);
   min-height: 100%;
+}
+
+.cardOn {
+  border-color: var(--gns-accent);
+}
+
+.pick,
+.pickOn {
+  font-family: var(--gns-font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--gns-fg-muted);
+}
+
+.pickOn {
+  color: var(--gns-accent);
 }
 
 .coverLink {
@@ -256,6 +323,10 @@
 
 .actions a:hover {
   color: var(--gns-field-teal);
+}
+
+.actions .buy {
+  margin-left: auto;
 }
 
 .muted {

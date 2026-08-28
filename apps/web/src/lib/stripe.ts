@@ -22,6 +22,11 @@ export function getStripe(): Stripe {
  * Canonical host is genusns.com — ignore stale Coolify sslip.io / 0dblabs fallbacks.
  */
 export function siteOrigin(req?: Request): string {
+  const host = req?.headers.get("host") ?? "";
+  if (host.startsWith("localhost") || host.startsWith("127.0.0.1")) {
+    const proto = req?.headers.get("x-forwarded-proto") ?? "http";
+    return `${proto}://${host}`;
+  }
   const configured = (
     process.env.GENUSNS_CHECKOUT_ORIGIN ??
     process.env.NEXT_PUBLIC_SITE_URL ??

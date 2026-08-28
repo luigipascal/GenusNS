@@ -20,6 +20,7 @@ import {
   type ExperimentLaw,
 } from "@genusns/genome-visuals";
 import { publicTraceRightsLabels } from "@genusns/rights";
+import { BuyBlock } from "@/components/BuyBlock";
 import { TRACK_PACKAGE_CONTENTS } from "@/lib/commerce";
 import { PlaybackProvider, usePlayback } from "@/lib/playback";
 import styles from "./specimen.module.css";
@@ -49,6 +50,8 @@ function SpecimenBody({
     published: boolean;
     inBacklog: boolean;
     hasMaster: boolean;
+    hasGenome: boolean;
+    buyable: boolean;
     smartLink: string | null;
   } | null>(null);
   const playback = usePlayback();
@@ -69,6 +72,8 @@ function SpecimenBody({
           published?: boolean;
           inBacklog?: boolean;
           hasMaster?: boolean;
+          hasGenome?: boolean;
+          buyable?: boolean;
           smartLink?: string | null;
         } | null) => {
           if (cancelled || !d) return;
@@ -76,6 +81,8 @@ function SpecimenBody({
             published: Boolean(d.published),
             inBacklog: Boolean(d.inBacklog),
             hasMaster: Boolean(d.hasMaster),
+            hasGenome: Boolean(d.hasGenome),
+            buyable: Boolean(d.buyable ?? d.hasMaster ?? d.hasGenome),
             smartLink: d.smartLink?.trim() || null,
           });
         },
@@ -205,12 +212,10 @@ function SpecimenBody({
               disabled={playback.mode !== "master"}
             >
               {playback.mode !== "master"
-                ? pubStatus?.inBacklog || pubStatus?.hasMaster
-                  ? "IN BACKLOG · ONE TRACK / DAY"
-                  : "AWAITING GENUS MASTER"
+                ? "NO PREVIEW"
                 : playback.playing
-                  ? "PAUSE"
-                  : "PLAY"}{" "}
+                  ? "PAUSE PREVIEW"
+                  : "PREVIEW"}{" "}
               {profile.canonicalId.replace("GENUS//NS:", "")}
             </button>
             <div className={`${styles.transport} mono`}>
@@ -229,37 +234,24 @@ function SpecimenBody({
             </div>
             <p className={`${styles.note} mono`}>
               {playback.mode === "master"
-                ? "GENUS MASTER · GENERATED FROM LAW PROMPT · NO AUTOPLAY"
-                : pubStatus?.inBacklog || pubStatus?.hasMaster
-                  ? "PACKAGE READY · AWAITING DAILY PUBLICATION SLOT"
-                  : "NO PREVIEW TRACK · OPEN {} FOR COMPOSE INSTRUCTION · PUBLISH MASTER FROM GENUS"}
+                ? "PREVIEW · NO AUTOPLAY"
+                : "NO PREVIEW TRACK"}
             </p>
-            {pubStatus?.smartLink ? (
-              <p className={styles.smartLinkRow}>
-                <a
-                  className={`${styles.play} ${styles.smartLink}`}
-                  href={pubStatus.smartLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  STREAM ON PLATFORMS
-                </a>
-              </p>
-            ) : pubStatus?.published ? (
-              <p className={styles.smartLinkRow}>
-                <button
-                  type="button"
-                  className={`${styles.play} ${styles.smartLinkSoon}`}
-                  disabled
-                  title="Ditto smart-link not live yet"
-                >
-                  PLATFORMS COMING UP
-                </button>
-              </p>
+            {pubStatus ? (
+              <BuyBlock
+                trackId={experiment.digest.slice(0, 6)}
+                offer={{
+                  buyable: pubStatus.buyable,
+                  hasMaster: pubStatus.hasMaster,
+                  hasGenome: pubStatus.hasGenome,
+                  smartLink: pubStatus.smartLink,
+                  published: pubStatus.published,
+                }}
+              />
             ) : null}
             <div className={styles.packageBox}>
               <p className={`${styles.packageTitle} mono`}>
-                ONE PRICE · FULL PACKAGE INCLUDES
+                BUILDER PACK CONTENTS
               </p>
               <ul className={styles.packageList}>
                 {TRACK_PACKAGE_CONTENTS.map((item) => (
@@ -269,27 +261,6 @@ function SpecimenBody({
                   </li>
                 ))}
               </ul>
-              <button
-                type="button"
-                className={styles.play}
-                disabled={!pubStatus?.published}
-                onClick={() => {
-                  void fetch("/api/checkout", {
-                    method: "POST",
-                    headers: { "Content-Type": "application/json" },
-                    body: JSON.stringify({
-                      kind: "track",
-                      trackId: experiment.digest.slice(0, 6),
-                    }),
-                  })
-                    .then((r) => r.json())
-                    .then((d: { url?: string; error?: string }) => {
-                      if (d.url) window.location.href = d.url;
-                    });
-                }}
-              >
-                {pubStatus?.published ? "BUY FULL PACKAGE" : "NOT YET PUBLISHED"}
-              </button>
             </div>
           </div>
         )}

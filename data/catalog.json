@@ -204,6 +204,235 @@
     "noveltyDistance": 0.1697
   },
   {
+    "digest": "065621f9fdb7b756",
+    "canonicalId": "GENUS//NS:065621",
+    "name": "Genus-065621",
+    "edo": 22,
+    "tonicHz": 159.44,
+    "generatorCents": 445.161,
+    "allowedDegrees": [
+      5,
+      9,
+      13,
+      18,
+      19
+    ],
+    "bpm": 196.38,
+    "cycleLength": 17,
+    "accentResidues": [
+      3,
+      8,
+      9,
+      10,
+      15
+    ],
+    "euclidean": [
+      3,
+      17
+    ],
+    "spectral": {
+      "centroid": 0.265,
+      "centroidSigma": 0.053,
+      "roughnessMax": 0.483,
+      "inharmonicity": 0.713
+    },
+    "form": {
+      "nodes": [
+        "B",
+        "C",
+        "Drift"
+      ],
+      "edges": [
+        [
+          "B",
+          "C",
+          0.667
+        ],
+        [
+          "C",
+          "Drift",
+          0.621
+        ],
+        [
+          "Drift",
+          "B",
+          0.484
+        ]
+      ]
+    },
+    "eventCount": 872,
+    "formPath": [
+      "B",
+      "C",
+      "Drift",
+      "B",
+      "C",
+      "Drift",
+      "B",
+      "C",
+      "Drift"
+    ],
+    "loopSec": 51.94012,
+    "rhythmRule": "Euclidean(3,17) on Z/17Z with accents [3, 8, 9, 10, 15]; generator 22-EDO stack",
+    "nearestKnown": "gamelan_proxy",
+    "noveltyDistance": 0.1877
+  },
+  {
+    "digest": "0876e5c2aa24f50e",
+    "canonicalId": "GENUS//NS:0876E5",
+    "name": "Genus-0876E5",
+    "edo": 12,
+    "tonicHz": 190.71,
+    "generatorCents": 185.497,
+    "allowedDegrees": [
+      2,
+      5,
+      6,
+      9,
+      11
+    ],
+    "bpm": 215.22,
+    "cycleLength": 12,
+    "accentResidues": [
+      0,
+      2
+    ],
+    "euclidean": [
+      2,
+      12
+    ],
+    "spectral": {
+      "centroid": 0.806,
+      "centroidSigma": 0.07,
+      "roughnessMax": 0.543,
+      "inharmonicity": 0.157
+    },
+    "form": {
+      "nodes": [
+        "D",
+        "Bloom",
+        "Bridge"
+      ],
+      "edges": [
+        [
+          "D",
+          "Bloom",
+          0.314
+        ],
+        [
+          "D",
+          "Bridge",
+          0.182
+        ],
+        [
+          "Bloom",
+          "Bridge",
+          0.838
+        ],
+        [
+          "Bridge",
+          "D",
+          0.968
+        ]
+      ]
+    },
+    "eventCount": 552,
+    "formPath": [
+      "D",
+      "Bloom",
+      "Bridge",
+      "D",
+      "Bloom",
+      "Bridge",
+      "D",
+      "Bloom",
+      "Bridge"
+    ],
+    "loopSec": 33.45414,
+    "rhythmRule": "Euclidean(2,12) on Z/12Z with accents [0, 2]; generator 12-EDO stack",
+    "nearestKnown": "gamelan_proxy",
+    "noveltyDistance": 0.1502
+  },
+  {
+    "digest": "18a1db535fee8dd5",
+    "canonicalId": "GENUS//NS:18A1DB",
+    "name": "Genus-18A1DB",
+    "edo": 22,
+    "tonicHz": 165.38,
+    "generatorCents": 339.771,
+    "allowedDegrees": [
+      0,
+      6,
+      9,
+      10,
+      20
+    ],
+    "bpm": 100.92,
+    "cycleLength": 11,
+    "accentResidues": [
+      2,
+      4,
+      5,
+      6,
+      10
+    ],
+    "euclidean": [
+      3,
+      11
+    ],
+    "spectral": {
+      "centroid": 0.789,
+      "centroidSigma": 0.118,
+      "roughnessMax": 0.306,
+      "inharmonicity": 0.531
+    },
+    "form": {
+      "nodes": [
+        "C",
+        "A",
+        "Bridge"
+      ],
+      "edges": [
+        [
+          "C",
+          "A",
+          0.955
+        ],
+        [
+          "A",
+          "Bridge",
+          0.629
+        ],
+        [
+          "Bridge",
+          "C",
+          0.645
+        ],
+        [
+          "Bridge",
+          "C",
+          0.384
+        ]
+      ]
+    },
+    "eventCount": 604,
+    "formPath": [
+      "C",
+      "A",
+      "Bridge",
+      "C",
+      "A",
+      "Bridge",
+      "C",
+      "A",
+      "Bridge"
+    ],
+    "loopSec": 65.39834,
+    "rhythmRule": "Euclidean(3,11) on Z/11Z with accents [2, 4, 5, 6, 10]; generator 22-EDO stack",
+    "nearestKnown": "gamelan_proxy",
+    "noveltyDistance": 0.1225
+  },
+  {
     "digest": "19615d49ec2d94fa",
     "canonicalId": "GENUS//NS:19615D",
     "name": "Genus-19615D",
@@ -429,6 +658,94 @@
     "noveltyDistance": 0.1403
   },
   {
+    "digest": "2a56edff39c62a8b",
+    "canonicalId": "GENUS//NS:2A56ED",
+    "name": "Genus-2A56ED",
+    "edo": 22,
+    "tonicHz": 85.65,
+    "generatorCents": 77.184,
+    "allowedDegrees": [
+      1,
+      2,
+      5,
+      10,
+      13,
+      15,
+      17,
+      18,
+      20,
+      21
+    ],
+    "bpm": 168.18,
+    "cycleLength": 16,
+    "accentResidues": [
+      8,
+      9,
+      13
+    ],
+    "euclidean": [
+      2,
+      16
+    ],
+    "spectral": {
+      "centroid": 0.379,
+      "centroidSigma": 0.217,
+      "roughnessMax": 0.226,
+      "inharmonicity": 0.74
+    },
+    "form": {
+      "nodes": [
+        "Bridge",
+        "E",
+        "Bloom",
+        "A"
+      ],
+      "edges": [
+        [
+          "Bridge",
+          "E",
+          0.662
+        ],
+        [
+          "E",
+          "Bloom",
+          0.762
+        ],
+        [
+          "Bloom",
+          "A",
+          0.629
+        ],
+        [
+          "Bloom",
+          "Bridge",
+          0.556
+        ],
+        [
+          "A",
+          "Bridge",
+          0.985
+        ]
+      ]
+    },
+    "eventCount": 748,
+    "formPath": [
+      "Bridge",
+      "E",
+      "Bloom",
+      "A",
+      "Bridge",
+      "E",
+      "Bloom",
+      "A",
+      "Bridge"
+    ],
+    "loopSec": 57.0817,
+    "rhythmRule": "Euclidean(2,16) on Z/16Z with accents [8, 9, 13]; generator 22-EDO stack",
+    "nearestKnown": "gamelan_proxy",
+    "noveltyDistance": 0.2093
+  },
+  {
     "digest": "2b85a0b263525916",
     "canonicalId": "GENUS//NS:2B85A0",
     "name": "Genus-2B85A0",
@@ -611,6 +928,98 @@
     "noveltyDistance": 0.1334
   },
   {
+    "digest": "33f369caa5811f90",
+    "canonicalId": "GENUS//NS:33F369",
+    "name": "Genus-33F369",
+    "edo": 53,
+    "tonicHz": 101.92,
+    "generatorCents": 101.215,
+    "allowedDegrees": [
+      3,
+      4,
+      6,
+      11,
+      12,
+      19,
+      20,
+      23,
+      29,
+      30,
+      34,
+      36,
+      37,
+      39,
+      41,
+      43,
+      44,
+      51
+    ],
+    "bpm": 224.22,
+    "cycleLength": 11,
+    "accentResidues": [
+      2,
+      3,
+      5,
+      7,
+      10
+    ],
+    "euclidean": [
+      4,
+      11
+    ],
+    "spectral": {
+      "centroid": 0.415,
+      "centroidSigma": 0.127,
+      "roughnessMax": 0.812,
+      "inharmonicity": 0.612
+    },
+    "form": {
+      "nodes": [
+        "Bridge",
+        "Drift",
+        "E"
+      ],
+      "edges": [
+        [
+          "Bridge",
+          "Drift",
+          0.467
+        ],
+        [
+          "Drift",
+          "E",
+          0.474
+        ],
+        [
+          "E",
+          "Bridge",
+          0.369
+        ],
+        [
+          "E",
+          "Drift",
+          0.556
+        ]
+      ]
+    },
+    "eventCount": 636,
+    "formPath": [
+      "Bridge",
+      "Drift",
+      "E",
+      "Drift",
+      "E",
+      "Drift",
+      "E",
+      "Drift",
+      "E"
+    ],
+    "loopSec": 29.43538,
+    "rhythmRule": "Euclidean(4,11) on Z/11Z with accents [2, 3, 5, 7, 10]; generator 53-EDO stack",
+    "nearestKnown": "gamelan_proxy",
+    "noveltyDistance": 0.2204
+  },
+  {
     "digest": "36050a02c998aa82",
     "canonicalId": "GENUS//NS:36050A",
     "name": "Genus-36050A",
@@ -731,6 +1140,92 @@
     "rhythmRule": "Euclidean(2,12) on Z/12Z with accents [1, 8]; generator 53-EDO stack",
     "nearestKnown": "western_pop",
     "noveltyDistance": 0.1534
+  },
+  {
+    "digest": "4012dd5e8afa5015",
+    "canonicalId": "GENUS//NS:4012DD",
+    "name": "Genus-4012DD",
+    "edo": 36,
+    "tonicHz": 214.98,
+    "generatorCents": 246.452,
+    "allowedDegrees": [
+      3,
+      14,
+      17,
+      19,
+      22,
+      27,
+      29,
+      33
+    ],
+    "bpm": 202.5,
+    "cycleLength": 13,
+    "accentResidues": [
+      2,
+      7,
+      9,
+      12
+    ],
+    "euclidean": [
+      6,
+      13
+    ],
+    "spectral": {
+      "centroid": 0.298,
+      "centroidSigma": 0.14,
+      "roughnessMax": 0.567,
+      "inharmonicity": 0.466
+    },
+    "form": {
+      "nodes": [
+        "Drift",
+        "A",
+        "Ash"
+      ],
+      "edges": [
+        [
+          "Drift",
+          "A",
+          0.453
+        ],
+        [
+          "A",
+          "Ash",
+          0.933
+        ],
+        [
+          "A",
+          "Ash",
+          0.133
+        ],
+        [
+          "Ash",
+          "Drift",
+          0.786
+        ],
+        [
+          "Ash",
+          "A",
+          0.274
+        ]
+      ]
+    },
+    "eventCount": 676,
+    "formPath": [
+      "Drift",
+      "A",
+      "Ash",
+      "Drift",
+      "A",
+      "Ash",
+      "Drift",
+      "A",
+      "Ash"
+    ],
+    "loopSec": 38.51852,
+    "rhythmRule": "Euclidean(6,13) on Z/13Z with accents [2, 7, 9, 12]; generator 36-EDO stack",
+    "nearestKnown": "gamelan_proxy",
+    "noveltyDistance": 0.1385
   },
   {
     "digest": "44c28cb0b2542eb8",
@@ -1106,6 +1601,99 @@
     "noveltyDistance": 0.1258
   },
   {
+    "digest": "537503bc8be59a0c",
+    "canonicalId": "GENUS//NS:537503",
+    "name": "Genus-537503",
+    "edo": 36,
+    "tonicHz": 160.13,
+    "generatorCents": 199.762,
+    "allowedDegrees": [
+      0,
+      5,
+      6,
+      9,
+      10,
+      14,
+      17,
+      18,
+      19,
+      20,
+      25,
+      28,
+      33
+    ],
+    "bpm": 100.92,
+    "cycleLength": 13,
+    "accentResidues": [
+      5,
+      6
+    ],
+    "euclidean": [
+      2,
+      13
+    ],
+    "spectral": {
+      "centroid": 0.819,
+      "centroidSigma": 0.099,
+      "roughnessMax": 0.849,
+      "inharmonicity": 0.67
+    },
+    "form": {
+      "nodes": [
+        "A",
+        "B",
+        "Bloom",
+        "Bridge",
+        "D"
+      ],
+      "edges": [
+        [
+          "A",
+          "B",
+          0.908
+        ],
+        [
+          "B",
+          "Bloom",
+          0.452
+        ],
+        [
+          "Bloom",
+          "Bridge",
+          0.754
+        ],
+        [
+          "Bridge",
+          "D",
+          0.436
+        ],
+        [
+          "D",
+          "A",
+          0.7
+        ]
+      ]
+    },
+    "eventCount": 588,
+    "formPath": [
+      "A",
+      "B",
+      "Bloom",
+      "Bridge",
+      "D",
+      "A",
+      "B",
+      "Bloom",
+      "Bridge",
+      "D",
+      "A"
+    ],
+    "loopSec": 77.28894,
+    "rhythmRule": "Euclidean(2,13) on Z/13Z with accents [5, 6]; generator 36-EDO stack",
+    "nearestKnown": "gamelan_proxy",
+    "noveltyDistance": 0.1853
+  },
+  {
     "digest": "5558675b19617525",
     "canonicalId": "GENUS//NS:555867",
     "name": "Genus-555867",
@@ -1208,6 +1796,83 @@
     "rhythmRule": "Euclidean(4,7) on Z/7Z with accents [0, 1, 2, 6]; generator 22-EDO stack",
     "nearestKnown": "gamelan_proxy",
     "noveltyDistance": 0.1761
+  },
+  {
+    "digest": "556bf9b9f624ab59",
+    "canonicalId": "GENUS//NS:556BF9",
+    "name": "Genus-556BF9",
+    "edo": 19,
+    "tonicHz": 86.68,
+    "generatorCents": 210.552,
+    "allowedDegrees": [
+      1,
+      2,
+      3,
+      4,
+      10,
+      11
+    ],
+    "bpm": 165.0,
+    "cycleLength": 17,
+    "accentResidues": [
+      4,
+      12
+    ],
+    "euclidean": [
+      3,
+      17
+    ],
+    "spectral": {
+      "centroid": 0.243,
+      "centroidSigma": 0.111,
+      "roughnessMax": 0.516,
+      "inharmonicity": 0.348
+    },
+    "form": {
+      "nodes": [
+        "Drift",
+        "E",
+        "A"
+      ],
+      "edges": [
+        [
+          "Drift",
+          "E",
+          0.807
+        ],
+        [
+          "E",
+          "A",
+          0.808
+        ],
+        [
+          "A",
+          "Drift",
+          0.955
+        ],
+        [
+          "A",
+          "Drift",
+          0.148
+        ]
+      ]
+    },
+    "eventCount": 742,
+    "formPath": [
+      "Drift",
+      "E",
+      "A",
+      "Drift",
+      "E",
+      "A",
+      "Drift",
+      "E",
+      "A"
+    ],
+    "loopSec": 61.81818,
+    "rhythmRule": "Euclidean(3,17) on Z/17Z with accents [4, 12]; generator 19-EDO stack",
+    "nearestKnown": "gamelan_proxy",
+    "noveltyDistance": 0.1248
   },
   {
     "digest": "5e85749ccae954f6",
@@ -1520,6 +2185,103 @@
     "noveltyDistance": 0.1276
   },
   {
+    "digest": "73f2f699b11a9e6e",
+    "canonicalId": "GENUS//NS:73F2F6",
+    "name": "Genus-73F2F6",
+    "edo": 36,
+    "tonicHz": 158.37,
+    "generatorCents": 223.191,
+    "allowedDegrees": [
+      0,
+      3,
+      5,
+      7,
+      8,
+      15,
+      17,
+      24,
+      27,
+      29,
+      30,
+      31,
+      32,
+      34,
+      35
+    ],
+    "bpm": 121.5,
+    "cycleLength": 24,
+    "accentResidues": [
+      3,
+      7,
+      15,
+      19
+    ],
+    "euclidean": [
+      2,
+      24
+    ],
+    "spectral": {
+      "centroid": 0.795,
+      "centroidSigma": 0.134,
+      "roughnessMax": 0.783,
+      "inharmonicity": 0.575
+    },
+    "form": {
+      "nodes": [
+        "Drift",
+        "Ash",
+        "C",
+        "Lock",
+        "B"
+      ],
+      "edges": [
+        [
+          "Drift",
+          "Ash",
+          0.774
+        ],
+        [
+          "Ash",
+          "C",
+          0.908
+        ],
+        [
+          "C",
+          "Lock",
+          0.603
+        ],
+        [
+          "Lock",
+          "B",
+          0.527
+        ],
+        [
+          "B",
+          "Drift",
+          0.372
+        ]
+      ]
+    },
+    "eventCount": 1126,
+    "formPath": [
+      "Drift",
+      "Ash",
+      "C",
+      "Lock",
+      "B",
+      "Drift",
+      "Ash",
+      "C",
+      "Lock",
+      "B",
+      "Drift"
+    ],
+    "loopSec": 118.51852,
+    "rhythmRule": "Euclidean(2,24) on Z/24Z with accents [3, 7, 15, 19]; generator 36-EDO stack",
+    "nearestKnown": "gamelan_proxy",
+    "noveltyDistance": 0.1679
+  },
+  {
     "digest": "7af3f57381837421",
     "canonicalId": "GENUS//NS:7AF3F5",
     "name": "Genus-7AF3F5",
@@ -1596,6 +2358,116 @@
     "rhythmRule": "Euclidean(5,5) on Z/5Z with accents [0, 2, 4]; generator 36-EDO stack",
     "nearestKnown": "gamelan_proxy",
     "noveltyDistance": 0.1995
+  },
+  {
+    "digest": "7de270527f7b255e",
+    "canonicalId": "GENUS//NS:7DE270",
+    "name": "Genus-7DE270",
+    "edo": 22,
+    "tonicHz": 137.62,
+    "generatorCents": 245.133,
+    "allowedDegrees": [
+      4,
+      6,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14,
+      17,
+      18,
+      20
+    ],
+    "bpm": 224.94,
+    "cycleLength": 13,
+    "accentResidues": [
+      3,
+      5,
+      6
+    ],
+    "euclidean": [
+      6,
+      13
+    ],
+    "spectral": {
+      "centroid": 0.213,
+      "centroidSigma": 0.233,
+      "roughnessMax": 0.375,
+      "inharmonicity": 0.649
+    },
+    "form": {
+      "nodes": [
+        "Drift",
+        "E",
+        "Bloom",
+        "A",
+        "D",
+        "B"
+      ],
+      "edges": [
+        [
+          "Drift",
+          "E",
+          0.335
+        ],
+        [
+          "Drift",
+          "A",
+          0.147
+        ],
+        [
+          "E",
+          "Bloom",
+          0.926
+        ],
+        [
+          "Bloom",
+          "A",
+          0.567
+        ],
+        [
+          "A",
+          "D",
+          0.662
+        ],
+        [
+          "D",
+          "B",
+          0.917
+        ],
+        [
+          "D",
+          "Bloom",
+          0.285
+        ],
+        [
+          "B",
+          "Drift",
+          0.759
+        ]
+      ]
+    },
+    "eventCount": 636,
+    "formPath": [
+      "Drift",
+      "E",
+      "Bloom",
+      "A",
+      "D",
+      "B",
+      "Drift",
+      "E",
+      "Bloom",
+      "A",
+      "D",
+      "B",
+      "Drift"
+    ],
+    "loopSec": 34.67591,
+    "rhythmRule": "Euclidean(6,13) on Z/13Z with accents [3, 5, 6]; generator 22-EDO stack",
+    "nearestKnown": "gamelan_proxy",
+    "noveltyDistance": 0.1389
   },
   {
     "digest": "8b7015124ef45106",
@@ -1891,6 +2763,129 @@
     "noveltyDistance": 0.127
   },
   {
+    "digest": "9581839586effdc5",
+    "canonicalId": "GENUS//NS:958183",
+    "name": "Genus-958183",
+    "edo": 53,
+    "tonicHz": 195.43,
+    "generatorCents": 511.01,
+    "allowedDegrees": [
+      1,
+      2,
+      5,
+      11,
+      12,
+      16,
+      18,
+      24,
+      25,
+      27,
+      31,
+      32,
+      33,
+      34,
+      36,
+      37,
+      38,
+      47,
+      48,
+      49,
+      51,
+      52
+    ],
+    "bpm": 262.08,
+    "cycleLength": 16,
+    "accentResidues": [
+      5,
+      13,
+      14
+    ],
+    "euclidean": [
+      7,
+      16
+    ],
+    "spectral": {
+      "centroid": 0.556,
+      "centroidSigma": 0.12,
+      "roughnessMax": 0.528,
+      "inharmonicity": 0.007
+    },
+    "form": {
+      "nodes": [
+        "D",
+        "B",
+        "Lock",
+        "Bloom",
+        "E"
+      ],
+      "edges": [
+        [
+          "D",
+          "B",
+          0.995
+        ],
+        [
+          "B",
+          "Lock",
+          0.905
+        ],
+        [
+          "B",
+          "Bloom",
+          0.442
+        ],
+        [
+          "Lock",
+          "Bloom",
+          0.502
+        ],
+        [
+          "Lock",
+          "D",
+          0.36
+        ],
+        [
+          "Bloom",
+          "E",
+          0.393
+        ],
+        [
+          "Bloom",
+          "E",
+          0.522
+        ],
+        [
+          "E",
+          "D",
+          0.343
+        ],
+        [
+          "E",
+          "B",
+          0.304
+        ]
+      ]
+    },
+    "eventCount": 746,
+    "formPath": [
+      "D",
+      "B",
+      "Lock",
+      "Bloom",
+      "E",
+      "D",
+      "B",
+      "Lock",
+      "Bloom",
+      "E",
+      "D"
+    ],
+    "loopSec": 36.63004,
+    "rhythmRule": "Euclidean(7,16) on Z/16Z with accents [5, 13, 14]; generator 53-EDO stack",
+    "nearestKnown": "edm_four",
+    "noveltyDistance": 0.1291
+  },
+  {
     "digest": "95b10aa69d56f3bf",
     "canonicalId": "GENUS//NS:95B10A",
     "name": "Genus-95B10A",
@@ -1987,6 +2982,121 @@
     "rhythmRule": "Euclidean(3,5) on Z/5Z with accents [0, 3, 4]; generator 53-EDO stack",
     "nearestKnown": "gamelan_proxy",
     "noveltyDistance": 0.1593
+  },
+  {
+    "digest": "981003df5733981a",
+    "canonicalId": "GENUS//NS:981003",
+    "name": "Genus-981003",
+    "edo": 24,
+    "tonicHz": 118.57,
+    "generatorCents": 311.257,
+    "allowedDegrees": [
+      3,
+      4,
+      6,
+      8,
+      11,
+      14,
+      18,
+      20,
+      21
+    ],
+    "bpm": 130.26,
+    "cycleLength": 17,
+    "accentResidues": [
+      0,
+      1,
+      2,
+      11,
+      16
+    ],
+    "euclidean": [
+      2,
+      17
+    ],
+    "spectral": {
+      "centroid": 0.61,
+      "centroidSigma": 0.247,
+      "roughnessMax": 0.451,
+      "inharmonicity": 0.225
+    },
+    "form": {
+      "nodes": [
+        "Lock",
+        "A",
+        "Bloom",
+        "Ash",
+        "D",
+        "B"
+      ],
+      "edges": [
+        [
+          "Lock",
+          "A",
+          0.518
+        ],
+        [
+          "Lock",
+          "B",
+          0.368
+        ],
+        [
+          "A",
+          "Bloom",
+          0.302
+        ],
+        [
+          "Bloom",
+          "Ash",
+          0.438
+        ],
+        [
+          "Ash",
+          "D",
+          0.555
+        ],
+        [
+          "Ash",
+          "Lock",
+          0.211
+        ],
+        [
+          "D",
+          "B",
+          0.803
+        ],
+        [
+          "D",
+          "Lock",
+          0.405
+        ],
+        [
+          "B",
+          "Lock",
+          0.305
+        ]
+      ]
+    },
+    "eventCount": 868,
+    "formPath": [
+      "Lock",
+      "A",
+      "Bloom",
+      "Ash",
+      "D",
+      "B",
+      "Lock",
+      "A",
+      "Bloom",
+      "Ash",
+      "D",
+      "B",
+      "Lock"
+    ],
+    "loopSec": 78.30493,
+    "rhythmRule": "Euclidean(2,17) on Z/17Z with accents [0, 1, 2, 11, 16]; generator 24-EDO stack",
+    "nearestKnown": "gamelan_proxy",
+    "noveltyDistance": 0.1306
   },
   {
     "digest": "9df6d5a7ac021e58",
@@ -2111,6 +3221,108 @@
     "noveltyDistance": 0.1854
   },
   {
+    "digest": "a03be8c43e178525",
+    "canonicalId": "GENUS//NS:A03BE8",
+    "name": "Genus-A03BE8",
+    "edo": 22,
+    "tonicHz": 70.1,
+    "generatorCents": 440.106,
+    "allowedDegrees": [
+      0,
+      2,
+      4,
+      9,
+      12,
+      14,
+      17,
+      20
+    ],
+    "bpm": 185.52,
+    "cycleLength": 11,
+    "accentResidues": [
+      0,
+      4,
+      5
+    ],
+    "euclidean": [
+      3,
+      11
+    ],
+    "spectral": {
+      "centroid": 0.614,
+      "centroidSigma": 0.187,
+      "roughnessMax": 0.716,
+      "inharmonicity": 0.688
+    },
+    "form": {
+      "nodes": [
+        "Bloom",
+        "E",
+        "Lock",
+        "D",
+        "Ash",
+        "Bridge"
+      ],
+      "edges": [
+        [
+          "Bloom",
+          "E",
+          0.613
+        ],
+        [
+          "E",
+          "Lock",
+          0.431
+        ],
+        [
+          "Lock",
+          "D",
+          0.897
+        ],
+        [
+          "Lock",
+          "Ash",
+          0.448
+        ],
+        [
+          "D",
+          "Ash",
+          0.647
+        ],
+        [
+          "Ash",
+          "Bridge",
+          0.577
+        ],
+        [
+          "Bridge",
+          "Bloom",
+          0.578
+        ]
+      ]
+    },
+    "eventCount": 544,
+    "formPath": [
+      "Bloom",
+      "E",
+      "Lock",
+      "D",
+      "Ash",
+      "Bridge",
+      "Bloom",
+      "E",
+      "Lock",
+      "D",
+      "Ash",
+      "Bridge",
+      "Bloom"
+    ],
+    "loopSec": 35.57568,
+    "rhythmRule": "Euclidean(3,11) on Z/11Z with accents [0, 4, 5]; generator 22-EDO stack",
+    "nearestKnown": "gamelan_proxy",
+    "noveltyDistance": 0.134
+  },
+  {
     "digest": "a7700a8890cec37f",
     "canonicalId": "GENUS//NS:A7700A",
     "name": "Genus-A7700A",
@@ -2225,6 +3437,119 @@
     "rhythmRule": "Euclidean(3,12) on Z/12Z with accents [0, 4, 5]; generator 31-EDO stack",
     "nearestKnown": "serial_modern",
     "noveltyDistance": 0.1922
+  },
+  {
+    "digest": "ab8f498bfc0112eb",
+    "canonicalId": "GENUS//NS:AB8F49",
+    "name": "Genus-AB8F49",
+    "edo": 24,
+    "tonicHz": 128.73,
+    "generatorCents": 286.413,
+    "allowedDegrees": [
+      3,
+      7,
+      8,
+      11,
+      19
+    ],
+    "bpm": 152.34,
+    "cycleLength": 24,
+    "accentResidues": [
+      11,
+      21
+    ],
+    "euclidean": [
+      4,
+      24
+    ],
+    "spectral": {
+      "centroid": 0.797,
+      "centroidSigma": 0.089,
+      "roughnessMax": 0.611,
+      "inharmonicity": 0.337
+    },
+    "form": {
+      "nodes": [
+        "B",
+        "Ash",
+        "E",
+        "A",
+        "Bridge",
+        "C"
+      ],
+      "edges": [
+        [
+          "B",
+          "Ash",
+          0.905
+        ],
+        [
+          "B",
+          "E",
+          0.555
+        ],
+        [
+          "Ash",
+          "E",
+          0.534
+        ],
+        [
+          "Ash",
+          "E",
+          0.213
+        ],
+        [
+          "E",
+          "A",
+          0.698
+        ],
+        [
+          "E",
+          "E",
+          0.572
+        ],
+        [
+          "A",
+          "Bridge",
+          0.853
+        ],
+        [
+          "Bridge",
+          "C",
+          0.946
+        ],
+        [
+          "Bridge",
+          "C",
+          0.232
+        ],
+        [
+          "C",
+          "B",
+          0.639
+        ]
+      ]
+    },
+    "eventCount": 1046,
+    "formPath": [
+      "B",
+      "Ash",
+      "E",
+      "A",
+      "Bridge",
+      "C",
+      "B",
+      "Ash",
+      "E",
+      "A",
+      "Bridge",
+      "C",
+      "B"
+    ],
+    "loopSec": 94.5254,
+    "rhythmRule": "Euclidean(4,24) on Z/24Z with accents [11, 21]; generator 24-EDO stack",
+    "nearestKnown": "gamelan_proxy",
+    "noveltyDistance": 0.1503
   },
   {
     "digest": "ad196bad94813392",
@@ -2514,6 +3839,287 @@
     "noveltyDistance": 0.1287
   },
   {
+    "digest": "cca84480779d586e",
+    "canonicalId": "GENUS//NS:CCA844",
+    "name": "Genus-CCA844",
+    "edo": 36,
+    "tonicHz": 116.16,
+    "generatorCents": 397.172,
+    "allowedDegrees": [
+      1,
+      3,
+      6,
+      8,
+      27,
+      28,
+      29,
+      33,
+      35
+    ],
+    "bpm": 95.28,
+    "cycleLength": 16,
+    "accentResidues": [
+      3,
+      4,
+      5
+    ],
+    "euclidean": [
+      2,
+      16
+    ],
+    "spectral": {
+      "centroid": 0.228,
+      "centroidSigma": 0.11,
+      "roughnessMax": 0.346,
+      "inharmonicity": 0.652
+    },
+    "form": {
+      "nodes": [
+        "Bloom",
+        "B",
+        "C",
+        "D"
+      ],
+      "edges": [
+        [
+          "Bloom",
+          "B",
+          0.961
+        ],
+        [
+          "Bloom",
+          "B",
+          0.362
+        ],
+        [
+          "B",
+          "C",
+          0.935
+        ],
+        [
+          "C",
+          "D",
+          0.313
+        ],
+        [
+          "C",
+          "Bloom",
+          0.402
+        ],
+        [
+          "D",
+          "Bloom",
+          0.597
+        ]
+      ]
+    },
+    "eventCount": 738,
+    "formPath": [
+      "Bloom",
+      "B",
+      "C",
+      "D",
+      "Bloom",
+      "B",
+      "C",
+      "Bloom",
+      "B"
+    ],
+    "loopSec": 100.75567,
+    "rhythmRule": "Euclidean(2,16) on Z/16Z with accents [3, 4, 5]; generator 36-EDO stack",
+    "nearestKnown": "gamelan_proxy",
+    "noveltyDistance": 0.2346
+  },
+  {
+    "digest": "dd77883ded9b3a36",
+    "canonicalId": "GENUS//NS:DD7788",
+    "name": "Genus-DD7788",
+    "edo": 12,
+    "tonicHz": 180.97,
+    "generatorCents": 261.358,
+    "allowedDegrees": [
+      1,
+      2,
+      5,
+      7
+    ],
+    "bpm": 112.56,
+    "cycleLength": 13,
+    "accentResidues": [
+      4,
+      5,
+      6
+    ],
+    "euclidean": [
+      2,
+      13
+    ],
+    "spectral": {
+      "centroid": 0.733,
+      "centroidSigma": 0.111,
+      "roughnessMax": 0.355,
+      "inharmonicity": 0.086
+    },
+    "form": {
+      "nodes": [
+        "B",
+        "E",
+        "D",
+        "Ash",
+        "Bloom"
+      ],
+      "edges": [
+        [
+          "B",
+          "E",
+          0.754
+        ],
+        [
+          "E",
+          "D",
+          0.983
+        ],
+        [
+          "E",
+          "Ash",
+          0.153
+        ],
+        [
+          "D",
+          "Ash",
+          0.698
+        ],
+        [
+          "Ash",
+          "Bloom",
+          0.999
+        ],
+        [
+          "Ash",
+          "D",
+          0.478
+        ],
+        [
+          "Bloom",
+          "B",
+          0.769
+        ]
+      ]
+    },
+    "eventCount": 618,
+    "formPath": [
+      "B",
+      "E",
+      "D",
+      "Ash",
+      "Bloom",
+      "B",
+      "E",
+      "D",
+      "Ash",
+      "Bloom",
+      "B"
+    ],
+    "loopSec": 69.29638,
+    "rhythmRule": "Euclidean(2,13) on Z/13Z with accents [4, 5, 6]; generator 12-EDO stack",
+    "nearestKnown": "gamelan_proxy",
+    "noveltyDistance": 0.1211
+  },
+  {
+    "digest": "de9a1866c65d236b",
+    "canonicalId": "GENUS//NS:DE9A18",
+    "name": "Genus-DE9A18",
+    "edo": 53,
+    "tonicHz": 201.14,
+    "generatorCents": 270.425,
+    "allowedDegrees": [
+      4,
+      5,
+      7,
+      8,
+      10,
+      11,
+      13,
+      18,
+      19,
+      21,
+      25,
+      29,
+      32,
+      35,
+      37,
+      38,
+      41,
+      45,
+      47,
+      51,
+      52
+    ],
+    "bpm": 269.76,
+    "cycleLength": 11,
+    "accentResidues": [
+      1,
+      2,
+      7,
+      8
+    ],
+    "euclidean": [
+      6,
+      11
+    ],
+    "spectral": {
+      "centroid": 0.496,
+      "centroidSigma": 0.194,
+      "roughnessMax": 0.388,
+      "inharmonicity": 0.766
+    },
+    "form": {
+      "nodes": [
+        "Ash",
+        "B",
+        "D"
+      ],
+      "edges": [
+        [
+          "Ash",
+          "B",
+          0.408
+        ],
+        [
+          "B",
+          "D",
+          0.504
+        ],
+        [
+          "B",
+          "D",
+          0.216
+        ],
+        [
+          "D",
+          "Ash",
+          0.836
+        ]
+      ]
+    },
+    "eventCount": 598,
+    "formPath": [
+      "Ash",
+      "B",
+      "D",
+      "Ash",
+      "B",
+      "D",
+      "Ash",
+      "B",
+      "D"
+    ],
+    "loopSec": 24.46619,
+    "rhythmRule": "Euclidean(6,11) on Z/11Z with accents [1, 2, 7, 8]; generator 53-EDO stack",
+    "nearestKnown": "gamelan_proxy",
+    "noveltyDistance": 0.1769
+  },
+  {
     "digest": "f5d42a4f382cdb12",
     "canonicalId": "GENUS//NS:F5D42A",
     "name": "Genus-F5D42A",
@@ -2618,6 +4224,119 @@
     "rhythmRule": "Euclidean(2,18) on Z/18Z with accents [1, 6, 17]; generator 24-EDO stack",
     "nearestKnown": "gamelan_proxy",
     "noveltyDistance": 0.1863
+  },
+  {
+    "digest": "f81d656aaea8d5a3",
+    "canonicalId": "GENUS//NS:F81D65",
+    "name": "Genus-F81D65",
+    "edo": 36,
+    "tonicHz": 158.23,
+    "generatorCents": 542.802,
+    "allowedDegrees": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      13,
+      14,
+      15,
+      18,
+      21,
+      27,
+      29,
+      32,
+      33,
+      34
+    ],
+    "bpm": 219.9,
+    "cycleLength": 17,
+    "accentResidues": [
+      5,
+      6,
+      8,
+      9,
+      11
+    ],
+    "euclidean": [
+      2,
+      17
+    ],
+    "spectral": {
+      "centroid": 0.15,
+      "centroidSigma": 0.162,
+      "roughnessMax": 0.26,
+      "inharmonicity": 0.297
+    },
+    "form": {
+      "nodes": [
+        "C",
+        "Bloom",
+        "B",
+        "Lock",
+        "Bridge"
+      ],
+      "edges": [
+        [
+          "C",
+          "Bloom",
+          0.698
+        ],
+        [
+          "Bloom",
+          "B",
+          0.904
+        ],
+        [
+          "Bloom",
+          "Bridge",
+          0.191
+        ],
+        [
+          "B",
+          "Lock",
+          0.742
+        ],
+        [
+          "B",
+          "C",
+          0.563
+        ],
+        [
+          "Lock",
+          "Bridge",
+          0.301
+        ],
+        [
+          "Bridge",
+          "C",
+          0.422
+        ],
+        [
+          "Bridge",
+          "Bloom",
+          0.319
+        ]
+      ]
+    },
+    "eventCount": 868,
+    "formPath": [
+      "C",
+      "Bloom",
+      "B",
+      "Lock",
+      "Bridge",
+      "C",
+      "Bloom",
+      "B",
+      "Lock",
+      "Bridge",
+      "C"
+    ],
+    "loopSec": 46.38472,
+    "rhythmRule": "Euclidean(2,17) on Z/17Z with accents [5, 6, 8, 9, 11]; generator 36-EDO stack",
+    "nearestKnown": "jazz_harmony",
+    "noveltyDistance": 0.1787
   },
   {
     "digest": "f9b2d3bc402d6563",

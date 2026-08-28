@@ -19,6 +19,7 @@ export interface CommerceOrder {
   currency?: string | null;
   serviceId?: string;
   trackId?: string;
+  sku?: string;
   downloadToken?: string;
   downloadExpiresAt?: string;
   downloadCount?: number;
@@ -138,6 +139,7 @@ export async function upsertPaidOrder(input: {
     stripeSessionId: input.sessionId,
     serviceId: input.metadata.serviceId,
     trackId: input.metadata.trackId,
+    sku: input.metadata.sku,
     metadata: input.metadata,
   };
 
@@ -151,9 +153,10 @@ export async function upsertPaidOrder(input: {
   order.kind = kind;
   order.serviceId = input.metadata.serviceId ?? order.serviceId;
   order.trackId = input.metadata.trackId ?? order.trackId;
+  order.sku = input.metadata.sku ?? order.sku;
   order.metadata = { ...order.metadata, ...input.metadata };
 
-  if (kind === "track" && !order.downloadToken) {
+  if ((kind === "track" || input.metadata.sku) && !order.downloadToken) {
     order.downloadToken = newDownloadToken();
     const days = Number(process.env.DOWNLOAD_TOKEN_DAYS ?? 7);
     order.downloadExpiresAt = new Date(
@@ -245,6 +248,7 @@ export function orderPublicSummary(order: CommerceOrder) {
     kind: order.kind,
     status: order.status,
     trackId: order.trackId ?? null,
+    sku: order.sku ?? order.metadata?.sku ?? null,
     serviceId: order.serviceId ?? null,
     downloadAvailable: Boolean(order.downloadToken),
     downloadUrl: order.downloadToken

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import type { ExperimentLaw } from "@genusns/genome-visuals";
 import { LEGAL } from "@/lib/legal";
+import { startCheckout } from "@/lib/startCheckout";
 import styles from "./catalogue.module.css";
 
 type PubStatus = {
@@ -11,6 +12,9 @@ type PubStatus = {
   inBacklog: boolean;
   publishedAt: string | null;
   smartLink?: string | null;
+  buyable?: boolean;
+  hasMaster?: boolean;
+  hasGenome?: boolean;
 };
 
 type Filter = "all" | "listen" | "queue";
@@ -20,15 +24,14 @@ function shortOf(e: ExperimentLaw): string {
 }
 
 function availability(s: PubStatus | undefined): Filter {
-  if (s?.published) return "listen";
+  if (s?.buyable) return "listen";
   return "queue";
 }
 
 function statusLabel(s: PubStatus | undefined): string {
-  if (s?.published && s.smartLink) return "Listen · Platforms · Buy";
-  if (s?.published) return "Listen · Buy · Platforms coming up";
-  if (s?.inBacklog) return "In backlog";
-  return "Awaiting master";
+  if (s?.buyable && s.smartLink) return "AVAILABLE NOW";
+  if (s?.buyable) return "AVAILABLE NOW · streaming links live soon";
+  return "NOT YET PUBLIC";
 }
 
 export function CatalogueClient() {
@@ -37,6 +40,37 @@ export function CatalogueClient() {
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState<Filter>("all");
   const [sort, setSort] = useState<"id" | "edo" | "bpm">("id");
+  const [buying, setBuying] = useState<string | null>(null);
+  const SET_SIZE = 20;
+  const SET_KEY = "genusns.set20";
+  const [picked, setPicked] = useState<string[]>(() => {
+    if (typeof window === "undefined") return [];
+    try {
+      const saved = JSON.parse(
+        window.localStorage.getItem(SET_KEY) ?? "[]",
+      ) as unknown;
+      if (!Array.isArray(saved)) return [];
+      return saved
+        .map((id) =>
+          String(id)
+            .replace(/[^a-fA-F0-9]/g, "")
+            .slice(0, 6)
+            .toUpperCase(),
+        )
+        .filter((id) => id.length === 6)
+        .slice(0, SET_SIZE);
+    } catch {
+      return [];
+    }
+  });
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(SET_KEY, JSON.stringify(picked));
+    } catch {
+      /* ignore */
+    }
+  }, [picked]);
 
   useEffect(() => {
     void fetch("/api/catalog")
@@ -85,8 +119,18 @@ export function CatalogueClient() {
   }, [experiments, status, query, filter, sort]);
 
   const listenCount = experiments.filter(
-    (e) => status[shortOf(e)]?.published,
+    (e) => status[shortOf(e)]?.buyable,
   ).length;
+  const required = Math.min(SET_SIZE, Math.max(listenCount, 1));
+  const setReady = picked.length === required && listenCount > 0;
+
+  function togglePick(id: string) {
+    setPicked((cur) => {
+      if (cur.includes(id)) return cur.filter((x) => x !== id);
+      if (cur.length >= required) return cur;
+      return [...cur, id];
+    });
+  }
 
   return (
     <main className={styles.page}>
@@ -112,10 +156,63 @@ export function CatalogueClient() {
         <h1>All species</h1>
         <p>
           Each box is one genome: cover grown from the law, then the numbers
-          that define the music. Published tracks can be listened to and bought
-          as a full package (£1.99).
+          that define the music. Buy the master to keep the files. Streaming
+          stays free.
         </p>
       </section>
+
+      {listenCount > 0 ? (
+        <section id="set-20" className={styles.bundle}>
+          <div>
+            <p className={`${styles.bundleKicker} mono`}>A SET OF 20</p>
+            <h2>
+              Build a set of {required} — master + builder pack — £24.99
+            </h2>
+            <p>
+              ADD TO SET is a shortlist. It unlocks one checkout at{" "}
+              {required}. Want three? Buy them separately, three times.{" "}
+              <s>~£80 bought separately.</s>
+              <br />
+              {picked.length} / {required} toward the set
+              {picked.length ? ` · ${picked.join(" · ")}` : ""}
+              {picked.length > 0 && picked.length < required ? (
+                <>
+                  {" · "}
+                  <button
+                    type="button"
+                    className={styles.pick}
+                    onClick={() => setPicked([])}
+                  >
+                    Clear shortlist
+                  </button>
+                </>
+              ) : null}
+            </p>
+          </div>
+          <button
+            type="button"
+            className={styles.bundleBuy}
+            disabled={!setReady || buying === "set"}
+            onClick={() => {
+              setBuying("set");
+              void startCheckout({
+                kind: "catalogue",
+                sku: "set_20",
+                trackIds: picked,
+              }).then((url) => {
+                setBuying(null);
+                if (url) window.location.href = url;
+              });
+            }}
+          >
+            {buying === "set"
+              ? "OPENING…"
+              : setReady
+                ? "BUY SET OF 20 — £24.99"
+                : `${required - picked.length} MORE TO UNLOCK £24.99`}
+          </button>
+        </section>
+      ) : null}
 
       <div className={styles.controls}>
         <label className={styles.search}>
@@ -168,7 +265,12 @@ export function CatalogueClient() {
             const st = status[id];
             const eu = e.euclidean ?? [0, 0];
             return (
-              <li key={e.digest} className={styles.card}>
+              <li
+                key={e.digest}
+                className={
+                  picked.includes(id) ? `${styles.card} ${styles.cardOn}` : styles.card
+                }
+              >
                 <Link href={`/g/${id}`} className={styles.coverLink}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
@@ -235,23 +337,70 @@ export function CatalogueClient() {
                     </p>
                   ) : null}
                   <div className={styles.actions}>
-                    <Link href={`/g/${id}?mode=listen`}>Open</Link>
-                    {st?.published ? (
-                      <Link href={`/g/${id}?mode=listen`}>Listen / Buy</Link>
-                    ) : (
-                      <span className={styles.muted}>Not on sale yet</span>
-                    )}
+                    {st?.buyable ? (
+                      <button
+                        type="button"
+                        className={picked.includes(id) ? styles.pickOn : styles.pick}
+                        onClick={() => togglePick(id)}
+                      >
+                        {picked.includes(id) ? "IN SET" : "ADD TO SET"}
+                      </button>
+                    ) : null}
+                    <Link href={`/g/${id}?mode=listen`}>Preview</Link>
                     {st?.smartLink ? (
                       <a
                         href={st.smartLink}
                         target="_blank"
                         rel="noopener noreferrer"
                       >
-                        Platforms
+                        Stream
                       </a>
-                    ) : st?.published ? (
-                      <span className={styles.muted}>Platforms coming up</span>
-                    ) : null}
+                    ) : (
+                      <span className={styles.muted}>
+                        {st?.buyable ? "Stream soon" : "Not yet public"}
+                      </span>
+                    )}
+                    {st?.hasMaster ? (
+                      <button
+                        type="button"
+                        className={styles.buy}
+                        disabled={buying === id}
+                        onClick={() => {
+                          setBuying(id);
+                          void startCheckout({
+                            kind: "track",
+                            trackId: id,
+                            sku: "master",
+                          }).then((url) => {
+                            setBuying(null);
+                            if (url) window.location.href = url;
+                          });
+                        }}
+                      >
+                        {buying === id ? "…" : "BUY £2.99"}
+                      </button>
+                    ) : st?.hasGenome ? (
+                      <button
+                        type="button"
+                        className={styles.buy}
+                        disabled={buying === id}
+                        onClick={() => {
+                          setBuying(id);
+                          void startCheckout({
+                            kind: "track",
+                            trackId: id,
+                            sku: "genome",
+                          }).then((url) => {
+                            setBuying(null);
+                            if (url) window.location.href = url;
+                          });
+                        }}
+                      >
+                        {buying === id ? "…" : "BUY £1.99"}
+                      </button>
+                    ) : (
+                      <span className={styles.muted}>Not yet public</span>
+                    )}
                   </div>
                 </div>
               </li>

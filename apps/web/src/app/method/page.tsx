@@ -51,7 +51,9 @@ export default function MethodPage() {
           <h2 className="mono">PUBLICATION</h2>
           <p>
             An immutable snapshot is sent to GENUS//NS. Hashes are verified.
-            Releases, kits, and the public registry are built here.
+            Releases, kits, and the public registry are built here. One new
+            species is unlocked on the listen ritual each UTC day — buying is
+            separate, and does not wait for that slot.
           </p>
         </li>
       </ol>

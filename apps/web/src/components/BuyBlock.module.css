@@ -1,0 +1,136 @@
+.block {
+  margin-top: var(--gns-space-3);
+  width: min(420px, 92vw);
+  text-align: left;
+}
+
+.kicker {
+  margin: 0 0 var(--gns-space-2);
+  font-size: var(--gns-text-xs);
+  letter-spacing: 0.2em;
+}
+
+.primary {
+  display: block;
+  width: 100%;
+  font-family: var(--gns-font-mono);
+  font-size: var(--gns-text-xs);
+  letter-spacing: 0.22em;
+  padding: 0.95rem 1.4rem;
+  border: 1px solid var(--gns-accent);
+  background: var(--gns-accent);
+  color: var(--gns-bg);
+}
+
+.primary:hover,
+.primary:focus-visible {
+  outline: 2px solid var(--gns-accent-2);
+  outline-offset: 2px;
+}
+
+.primary:disabled {
+  opacity: 0.55;
+}
+
+.ghost {
+  display: inline-block;
+  margin-top: var(--gns-space-2);
+  font-family: var(--gns-font-mono);
+  font-size: var(--gns-text-xs);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--gns-fg-muted);
+  border-bottom: 1px solid var(--gns-line);
+}
+
+.ghost:hover {
+  color: var(--gns-fg);
+}
+
+.sub {
+  margin: 0.4rem 0 0;
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  color: var(--gns-fg-muted);
+}
+
+.value {
+  margin: var(--gns-space-2) 0 0;
+  font-family: var(--gns-font-body);
+  font-size: var(--gns-text-sm);
+  line-height: 1.45;
+  color: color-mix(in oklab, var(--gns-fg) 86%, var(--gns-fg-muted));
+}
+
+.soon {
+  margin: var(--gns-space-2) 0 0;
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  color: var(--gns-fg-muted);
+}
+
+.tertiary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+  margin-top: var(--gns-space-3);
+}
+
+.link {
+  font-family: var(--gns-font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--gns-fg);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.link:disabled {
+  opacity: 0.5;
+}
+
+.consent {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  margin-top: var(--gns-space-3);
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: var(--gns-fg-muted);
+}
+
+.consent input {
+  margin-top: 0.2rem;
+}
+
+.consent a {
+  color: inherit;
+}
+
+.error {
+  margin: 0.6rem 0 0;
+  font-size: 0.8rem;
+  color: var(--gns-oxide);
+}
+
+.sticky {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 20;
+  padding: 0.65rem 1rem calc(0.65rem + env(safe-area-inset-bottom));
+  background: color-mix(in oklab, var(--gns-bg) 88%, transparent);
+  border-top: 1px solid var(--gns-line);
+  display: flex;
+  justify-content: center;
+}
+
+.sticky .primary {
+  width: min(420px, 92vw);
+}

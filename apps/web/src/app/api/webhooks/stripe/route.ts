@@ -1,7 +1,8 @@
 import { NextResponse } from "next/server";
 import type Stripe from "stripe";
+import { notifyPaidOrder } from "@/lib/buyerNotify";
 import { upsertPaidOrder } from "@/lib/orders";
-import { getStripe } from "@/lib/stripe";
+import { getStripe, siteOrigin } from "@/lib/stripe";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -54,7 +55,7 @@ export async function POST(req: Request) {
           session.payment_status === "paid" ||
           event.type === "checkout.session.async_payment_succeeded";
         if (paid) {
-          await upsertPaidOrder({
+          const order = await upsertPaidOrder({
             sessionId: session.id,
             paymentIntentId:
               typeof session.payment_intent === "string"
@@ -70,6 +71,9 @@ export async function POST(req: Request) {
                 String(v ?? ""),
               ]),
             ),
+          });
+          void notifyPaidOrder(order, siteOrigin()).catch((err) => {
+            console.error("[stripe webhook] notify failed", err);
           });
         }
         break;

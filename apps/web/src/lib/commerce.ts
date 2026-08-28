@@ -25,11 +25,6 @@ export const SERVICE_CATALOG: Record<
 /** What one species purchase includes — shown to buyers before/after pay. */
 export const TRACK_PACKAGE_CONTENTS = [
   {
-    id: "master",
-    label: "Genus master audio (≤2 min)",
-    detail: "Realised from the locked compose instruction",
-  },
-  {
     id: "cover",
     label: "Cover art (cover.png)",
     detail: "3000×3000 genome-wheel cover for this species",
@@ -68,15 +63,14 @@ export const TRACK_PACKAGE_CONTENTS = [
 
 export function trackPackageStripeDescription(trackId: string): string {
   const id = trackId.toUpperCase().slice(0, 6);
-  // Stripe product description max ~500 chars — keep exhaustive list on-site.
   return (
-    `GENUS//NS:${id} full package (one price): Genus master ≤2min, cover.png, ` +
-    `LAW.json, compose instruction, foundry brief + prompts, loop MIDI, ` +
-    `grid/tuning/form artefacts, manifest. Not audio-only.`
+    `GENUS//NS:${id} builder pack: cover.png, LAW.json, compose instruction, ` +
+    `foundry brief + prompts, loop MIDI, grid/tuning/form artefacts, manifest. ` +
+    `Does not include the release master.`
   );
 }
 
 export function trackPricePence(): number {
-  return Number(process.env.STRIPE_TRACK_PRICE_GBP_PENCE ?? 199);
+  return Number(process.env.STRIPE_GENOME_PRICE_GBP_PENCE ?? process.env.STRIPE_TRACK_PRICE_GBP_PENCE ?? 199);
 }
 

@@ -1,0 +1,14 @@
+{
+  "schema": "genusns.products.v1",
+  "currency": "gbp",
+  "prices_pence": {
+    "master": 299,
+    "genome": 199,
+    "bundle_track": 399,
+    "set_20": 2499,
+    "full_catalogue": 2499
+  },
+  "set_size": 20,
+  "catalogue_anchor_gbp": 80,
+  "notes": "£24.99 is a set of 20 species the buyer picks, not the whole growing catalogue. full_catalogue is a legacy alias for set_20."
+}

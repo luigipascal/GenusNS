@@ -106,6 +106,9 @@ export default function HomePage() {
         <Link href="/catalogue" className={styles.action}>
           CATALOGUE
         </Link>
+        <Link href="/catalogue#set-20" className={styles.action}>
+          A SET OF 20 — £24.99
+        </Link>
         <Link href="/registry" className={styles.action}>
           ENTER THE REGISTRY
         </Link>
