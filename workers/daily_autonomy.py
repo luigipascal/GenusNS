@@ -428,6 +428,36 @@ def _package(short: str, digest: str, master: Path, brief: dict) -> Path:
     return zip_path
 
 
+def _png_to_cover_jpg(png: Path, jpg: Path) -> None:
+    """Ditto eligibility requires READY_FOR_DITTO/<ID>/cover.jpg (3000×3000 RGB)."""
+    try:
+        from PIL import Image
+    except ImportError:
+        subprocess.run(
+            [
+                "magick",
+                str(png),
+                "-background",
+                "black",
+                "-alpha",
+                "remove",
+                "-quality",
+                "92",
+                str(jpg),
+            ],
+            check=True,
+        )
+        return
+    im = Image.open(png)
+    if im.mode in ("RGBA", "LA"):
+        bg = Image.new("RGB", im.size, (0, 0, 0))
+        bg.paste(im, mask=im.split()[-1])
+        rgb = bg
+    else:
+        rgb = im.convert("RGB")
+    rgb.save(jpg, "JPEG", quality=92, optimize=True)
+
+
 def _stage_master(short: str, master: Path) -> None:
     audio_dir = DATA / "READY_FOR_DITTO" / short / "audio"
     audio_dir.mkdir(parents=True, exist_ok=True)
@@ -435,6 +465,30 @@ def _stage_master(short: str, master: Path) -> None:
     masters = DATA / "masters"
     masters.mkdir(parents=True, exist_ok=True)
     shutil.copy2(master, masters / f"{short.lower()}.mp3")
+    _stage_ditto_cover(short)
+
+
+def _stage_ditto_cover(short: str) -> None:
+    kit = DATA / "READY_FOR_DITTO" / short
+    kit.mkdir(parents=True, exist_ok=True)
+    png = DATA / "covers" / f"{short.lower()}.png"
+    if not png.is_file():
+        png = kit / "cover.png"
+    if not png.is_file():
+        print(f"cover skip {short}: no PNG to convert")
+        return
+    kit_png = kit / "cover.png"
+    if png.resolve() != kit_png.resolve():
+        shutil.copy2(png, kit_png)
+    jpg = kit / "cover.jpg"
+    if not jpg.is_file():
+        _png_to_cover_jpg(kit_png, jpg)
+    pkg = DATA / "packages" / short
+    if pkg.is_dir():
+        if not (pkg / "cover.png").is_file():
+            shutil.copy2(kit_png, pkg / "cover.png")
+        if jpg.is_file() and not (pkg / "cover.jpg").is_file():
+            shutil.copy2(jpg, pkg / "cover.jpg")
 
 
 def _enqueue(short: str, digest: str, zip_path: Path) -> None:

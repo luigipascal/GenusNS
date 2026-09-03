@@ -1,0 +1,423 @@
+{
+  "schema": "genusns.publish.v1",
+  "maxPerDay": 1,
+  "entries": [
+    {
+      "id": "00D88E",
+      "digest": "00d88ef0aa406864",
+      "publishedAt": "2026-08-13T17:16:51.261874Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\00D88E\\GENUSNS_00D88E.zip",
+      "smartLink": "https://ditto.fm/00d88e",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "19615D",
+      "digest": "19615d49ec2d94fa",
+      "publishedAt": "2026-08-13T17:19:08.593920Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\19615D\\GENUSNS_19615D.zip",
+      "bootstrap": true,
+      "smartLink": "https://ditto.fm/19615d",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "288FBD",
+      "digest": "288fbdc2281bc4c8",
+      "publishedAt": "2026-08-13T17:19:08.604917Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\288FBD\\GENUSNS_288FBD.zip",
+      "bootstrap": true,
+      "smartLink": "https://ditto.fm/288fbd",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "2B85A0",
+      "digest": "2b85a0b263525916",
+      "publishedAt": "2026-08-13T17:19:08.614915Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\2B85A0\\GENUSNS_2B85A0.zip",
+      "bootstrap": true,
+      "smartLink": "https://ditto.fm/2b85a0",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "36050A",
+      "digest": "36050a02c998aa82",
+      "publishedAt": "2026-08-13T17:28:09.727512Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\36050A\\GENUSNS_36050A.zip",
+      "bootstrap": true,
+      "smartLink": "https://ditto.fm/36050a",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "4651EB",
+      "digest": "4651eb582dc5fb3f",
+      "publishedAt": "2026-08-13T17:28:09.734167Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\4651EB\\GENUSNS_4651EB.zip",
+      "bootstrap": true,
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "6336B6",
+      "digest": "6336b67cd614ef99",
+      "publishedAt": "2026-08-13T17:28:09.741755Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\6336B6\\GENUSNS_6336B6.zip",
+      "bootstrap": true,
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "691620",
+      "digest": "691620c37be04908",
+      "publishedAt": "2026-08-13T17:42:27.251979Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\691620\\GENUSNS_691620.zip",
+      "bootstrap": true,
+      "smartLink": "https://ditto.fm/691620",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "7AF3F5",
+      "digest": "7af3f57381837421",
+      "publishedAt": "2026-08-13T17:42:27.258507Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\7AF3F5\\GENUSNS_7AF3F5.zip",
+      "bootstrap": true,
+      "smartLink": "https://ditto.fm/7af3f5",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "8CCFD9",
+      "digest": "8ccfd910e5d6bb7d",
+      "publishedAt": "2026-08-13T18:03:16.150100Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\8CCFD9\\GENUSNS_8CCFD9.zip",
+      "bootstrap": true,
+      "smartLink": "https://ditto.fm/8ccfd9",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "95B10A",
+      "digest": "95b10aa69d56f3bf",
+      "publishedAt": "2026-08-13T18:03:16.160557Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\95B10A\\GENUSNS_95B10A.zip",
+      "bootstrap": true,
+      "smartLink": "https://ditto.fm/95b10a",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "A7700A",
+      "digest": "a7700a8890cec37f",
+      "publishedAt": "2026-08-13T18:03:16.165805Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\A7700A\\GENUSNS_A7700A.zip",
+      "bootstrap": true,
+      "smartLink": "https://ditto.fm/a7700a",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "AFCBE2",
+      "digest": "afcbe26ef1b5c3bd",
+      "publishedAt": "2026-08-13T18:03:16.172130Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\AFCBE2\\GENUSNS_AFCBE2.zip",
+      "bootstrap": true,
+      "smartLink": "https://ditto.fm/afcbe2",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "C1AF30",
+      "digest": "c1af303c30a36205",
+      "publishedAt": "2026-08-13T18:13:21.767779Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\C1AF30\\GENUSNS_C1AF30.zip",
+      "bootstrap": true,
+      "smartLink": "https://ditto.fm/c1af30",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "F5D42A",
+      "digest": "f5d42a4f382cdb12",
+      "publishedAt": "2026-08-13T18:13:21.770787Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\F5D42A\\GENUSNS_F5D42A.zip",
+      "bootstrap": true,
+      "smartLink": "https://ditto.fm/f5d42a",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "F9B2D3",
+      "digest": "f9b2d3bc402d6563",
+      "publishedAt": "2026-08-13T18:13:21.775289Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\F9B2D3\\GENUSNS_F9B2D3.zip",
+      "bootstrap": true,
+      "smartLink": "https://ditto.fm/f9b2d3",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "0012BA",
+      "digest": "0012ba31dcf0978d",
+      "publishedAt": "2026-08-14T07:57:20.877397Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\0012BA\\GENUSNS_0012BA.zip",
+      "bootstrap": false,
+      "smartLink": "https://ditto.fm/0012ba",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "2D77B2",
+      "digest": "2d77b27319884e80",
+      "publishedAt": "2026-08-16T11:02:50.383469Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\2D77B2\\GENUSNS_2D77B2.zip",
+      "bootstrap": false,
+      "smartLink": "https://ditto.fm/2d77b2",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "49702A",
+      "digest": "49702a84e2809da5",
+      "publishedAt": "2026-08-17T04:15:03.769425Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\49702A\\GENUSNS_49702A.zip",
+      "bootstrap": false,
+      "smartLink": "https://ditto.fm/49702a",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "49D3FE",
+      "digest": "49d3fe19a19f30eb",
+      "publishedAt": "2026-08-18T04:15:04.132880Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\49D3FE\\GENUSNS_49D3FE.zip",
+      "bootstrap": false,
+      "smartLink": "https://ditto.fm/49d3fe",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "555867",
+      "digest": "5558675b19617525",
+      "publishedAt": "2026-08-19T04:15:05.077287Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\555867\\GENUSNS_555867.zip",
+      "bootstrap": false,
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "5E8574",
+      "digest": "5e85749ccae954f6",
+      "publishedAt": "2026-08-20T04:15:04.518733Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\5E8574\\GENUSNS_5E8574.zip",
+      "bootstrap": false,
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "065621",
+      "digest": "065621f9fdb7b756",
+      "publishedAt": "2026-08-25T17:10:03Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\065621\\GENUSNS_065621.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "0876E5",
+      "digest": "0876e5c2aa24f50e",
+      "publishedAt": "2026-08-25T17:10:03Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\0876E5\\GENUSNS_0876E5.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "18A1DB",
+      "digest": "18a1db535fee8dd5",
+      "publishedAt": "2026-08-25T17:10:03Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\18A1DB\\GENUSNS_18A1DB.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "2A56ED",
+      "digest": "2a56edff39c62a8b",
+      "publishedAt": "2026-08-25T17:10:03Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\2A56ED\\GENUSNS_2A56ED.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "33F369",
+      "digest": "33f369caa5811f90",
+      "publishedAt": "2026-08-25T17:10:03Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\33F369\\GENUSNS_33F369.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "537503",
+      "digest": "537503bc8be59a0c",
+      "publishedAt": "2026-08-25T17:10:03Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\537503\\GENUSNS_537503.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "73F2F6",
+      "digest": "73f2f699b11a9e6e",
+      "publishedAt": "2026-08-25T17:10:03Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\73F2F6\\GENUSNS_73F2F6.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "A03BE8",
+      "digest": "a03be8c43e178525",
+      "publishedAt": "2026-08-25T17:10:03Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\A03BE8\\GENUSNS_A03BE8.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "4012DD",
+      "digest": "4012dd5e8afa5015",
+      "publishedAt": "2026-08-28T08:31:03Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\4012DD\\GENUSNS_4012DD.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "556BF9",
+      "digest": "556bf9b9f624ab59",
+      "publishedAt": "2026-08-28T08:31:03Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\556BF9\\GENUSNS_556BF9.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "7DE270",
+      "digest": "7de270527f7b255e",
+      "publishedAt": "2026-08-28T08:31:03Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\7DE270\\GENUSNS_7DE270.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "958183",
+      "digest": "9581839586effdc5",
+      "publishedAt": "2026-08-28T08:31:03Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\958183\\GENUSNS_958183.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "AB8F49",
+      "digest": "ab8f498bfc0112eb",
+      "publishedAt": "2026-08-28T08:31:03Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\AB8F49\\GENUSNS_AB8F49.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "CCA844",
+      "digest": "cca84480779d586e",
+      "publishedAt": "2026-08-28T08:31:03Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\CCA844\\GENUSNS_CCA844.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "DE9A18",
+      "digest": "de9a1866c65d236b",
+      "publishedAt": "2026-08-28T08:31:03Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\DE9A18\\GENUSNS_DE9A18.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "F81D65",
+      "digest": "f81d656aaea8d5a3",
+      "publishedAt": "2026-08-28T08:31:03Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\F81D65\\GENUSNS_F81D65.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "22DBE9",
+      "digest": "22dbe9e929cd5cb4",
+      "publishedAt": "2026-08-30T12:03:10Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\22DBE9\\GENUSNS_22DBE9.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "407240",
+      "digest": "407240b386d6b73b",
+      "publishedAt": "2026-08-30T12:03:10Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\407240\\GENUSNS_407240.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "5397CB",
+      "digest": "5397cb04afc6d582",
+      "publishedAt": "2026-08-30T12:03:10Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\5397CB\\GENUSNS_5397CB.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "881C79",
+      "digest": "881c79f6dc3a65a1",
+      "publishedAt": "2026-08-30T12:03:10Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\881C79\\GENUSNS_881C79.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "982A1A",
+      "digest": "982a1a54273ef2c0",
+      "publishedAt": "2026-08-30T12:03:10Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\982A1A\\GENUSNS_982A1A.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "ACBCE9",
+      "digest": "acbce93a3163d24e",
+      "publishedAt": "2026-08-30T12:03:10Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\ACBCE9\\GENUSNS_ACBCE9.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "D8ECDB",
+      "digest": "d8ecdb02a6579f76",
+      "publishedAt": "2026-08-30T12:03:10Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\D8ECDB\\GENUSNS_D8ECDB.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "E657AC",
+      "digest": "e657ac971a970b81",
+      "publishedAt": "2026-08-30T12:03:10Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\E657AC\\GENUSNS_E657AC.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "44C28C",
+      "digest": "44c28cb0b2542eb8",
+      "publishedAt": "2026-09-01T14:35:39Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\44C28C\\GENUSNS_44C28C.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "8B7015",
+      "digest": "8b7015124ef45106",
+      "publishedAt": "2026-09-01T14:35:39Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\8B7015\\GENUSNS_8B7015.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "94933C",
+      "digest": "94933c69dace2e3b",
+      "publishedAt": "2026-09-01T14:35:39Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\94933C\\GENUSNS_94933C.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "981003",
+      "digest": "981003df5733981a",
+      "publishedAt": "2026-09-01T14:35:39Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\981003\\GENUSNS_981003.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "9DF6D5",
+      "digest": "9df6d5a7ac021e58",
+      "publishedAt": "2026-09-01T14:35:39Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\9DF6D5\\GENUSNS_9DF6D5.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "AD196B",
+      "digest": "ad196bad94813392",
+      "publishedAt": "2026-09-01T14:35:39Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\AD196B\\GENUSNS_AD196B.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "DD7788",
+      "digest": "dd77883ded9b3a36",
+      "publishedAt": "2026-09-01T14:35:39Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\DD7788\\GENUSNS_DD7788.zip",
+      "connectedFromLaptop": true
+    },
+    {
+      "id": "FA4D01",
+      "digest": "fa4d0141afbb8ae4",
+      "publishedAt": "2026-09-01T14:35:39Z",
+      "packageZip": "E:\\0dblabs\\GenusNS\\data\\packages\\FA4D01\\GENUSNS_FA4D01.zip",
+      "connectedFromLaptop": true
+    }
+  ]
+}

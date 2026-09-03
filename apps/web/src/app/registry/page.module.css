@@ -63,37 +63,38 @@
   transform: translate(-50%, -50%);
   display: grid;
   justify-items: center;
-  gap: 0.35rem;
-  width: var(--glyph-size, 5.5rem);
+  gap: 0.25rem;
+  width: max-content;
   z-index: 1;
 }
 
-.glyph {
-  width: 100%;
-  transition: transform 280ms var(--gns-ease-structural);
-  filter: drop-shadow(0 0 10px color-mix(in oklab, var(--gns-accent) 35%, transparent));
+.dot {
+  width: var(--dot-size, 0.55rem);
+  height: var(--dot-size, 0.55rem);
+  border-radius: 50%;
+  background: var(--gns-accent, #e8e6e1);
+  box-shadow: 0 0 0 1px color-mix(in oklab, var(--gns-accent) 35%, transparent);
+  transition:
+    transform 220ms var(--gns-ease-structural),
+    box-shadow 220ms var(--gns-ease-structural);
 }
 
-.glyph :global(svg) {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-.species:hover .glyph,
-.species:focus-visible .glyph {
-  transform: scale(1.18);
+.species:hover .dot,
+.species:focus-visible .dot {
+  transform: scale(1.65);
+  box-shadow: 0 0 12px color-mix(in oklab, var(--gns-accent) 55%, transparent);
   z-index: 2;
 }
 
 .label {
   text-align: center;
-  font-size: 0.58rem;
-  letter-spacing: 0.1em;
-  line-height: 1.4;
+  font-size: 0.52rem;
+  letter-spacing: 0.12em;
+  line-height: 1.2;
   color: var(--gns-fg);
-  opacity: 0.55;
-  transition: opacity 280ms var(--gns-ease-structural);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 220ms var(--gns-ease-structural);
   white-space: nowrap;
 }
 

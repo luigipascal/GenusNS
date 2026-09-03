@@ -6,7 +6,6 @@ import type { ExperimentLaw } from "@genusns/genome-visuals";
 import {
   createGenomeVisualProfile,
   listExperiments,
-  renderGenomeGlyphSvg,
 } from "@genusns/genome-visuals";
 import styles from "./page.module.css";
 
@@ -117,11 +116,8 @@ export default function RegistryPage() {
           {filtered.map(({ experiment: e, profile }) => {
             const x = (e.edo / edoMax) * 78 + 8;
             const y = 88 - (e.cycleLength / cycleMax) * 70;
-            const size = 4.2 + (e.eventCount / 1200) * 3.2;
-            const glyph = renderGenomeGlyphSvg(profile, {
-              size: 128,
-              animate: false,
-            });
+            // Dot radius from event density — keep small so the field stays readable.
+            const size = 0.45 + Math.min(1.1, (e.eventCount / 1200) * 0.9);
             return (
               <Link
                 key={e.digest}
@@ -131,21 +127,16 @@ export default function RegistryPage() {
                   {
                     left: `${x}%`,
                     top: `${y}%`,
-                    "--glyph-size": `${size}rem`,
+                    "--dot-size": `${size}rem`,
                     "--gns-accent": profile.palette.primaryAccent,
                   } as CSSProperties
                 }
                 role="listitem"
                 title={`${e.canonicalId} · ${e.edo}-EDO · ${e.cycleLength} · ${e.bpm}`}
               >
-                <span
-                  className={styles.glyph}
-                  dangerouslySetInnerHTML={{ __html: glyph }}
-                />
+                <span className={styles.dot} aria-hidden />
                 <span className={`${styles.label} mono`}>
                   {e.digest.slice(0, 6).toUpperCase()}
-                  <br />
-                  {e.edo}-EDO · {e.cycleLength} · {e.bpm}
                 </span>
               </Link>
             );

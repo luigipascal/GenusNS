@@ -128,20 +128,13 @@ export function renderFormGraphSvg(
     });
   }
 
+  // Dots only — edges/labels made the specimen form graph unreadable at scale.
   const parts: string[] = [];
-  for (const e of graphEdges) {
-    const a = positions.get(e.from);
-    const b = positions.get(e.to);
-    if (!a || !b) continue;
-    parts.push(
-      `<line x1="${a.x.toFixed(1)}" y1="${a.y.toFixed(1)}" x2="${b.x.toFixed(1)}" y2="${b.y.toFixed(1)}" stroke="${palette.secondaryAccent}" stroke-width="${(0.5 + e.weight * 2).toFixed(2)}" opacity="${(0.25 + e.weight * 0.55).toFixed(2)}"/>`,
-    );
-  }
+  void graphEdges;
   for (const name of formNodes) {
     const p = positions.get(name)!;
     parts.push(
-      `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="4" fill="${palette.primaryAccent}"/>`,
-      `<text x="${p.x.toFixed(1)}" y="${(p.y - 10).toFixed(1)}" text-anchor="middle" font-size="10" fill="${palette.foreground}" font-family="ui-monospace, monospace">${name}</text>`,
+      `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="3.5" fill="${palette.primaryAccent}"><title>${name}</title></circle>`,
     );
   }
 

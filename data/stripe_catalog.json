@@ -244,6 +244,94 @@
       "currency": "gbp",
       "url": "https://genusns.com/g/5e8574",
       "created": true
+    },
+    "44C28C": {
+      "id": "44C28C",
+      "digest": "44c28cb0b2542eb8",
+      "productId": "genusns_44c28c",
+      "priceId": "price_1UBWiZ6MQAjxm2yokSCJyFZ3",
+      "lookupKey": "genusns_44c28c_gbp",
+      "unitAmount": 199,
+      "currency": "gbp",
+      "url": "https://genusns.com/g/44c28c",
+      "created": true
+    },
+    "8B7015": {
+      "id": "8B7015",
+      "digest": "8b7015124ef45106",
+      "productId": "genusns_8b7015",
+      "priceId": "price_1UBWia6MQAjxm2yoEPYcZAWo",
+      "lookupKey": "genusns_8b7015_gbp",
+      "unitAmount": 199,
+      "currency": "gbp",
+      "url": "https://genusns.com/g/8b7015",
+      "created": true
+    },
+    "94933C": {
+      "id": "94933C",
+      "digest": "94933c69dace2e3b",
+      "productId": "genusns_94933c",
+      "priceId": "price_1UBWia6MQAjxm2yolc3mB9sZ",
+      "lookupKey": "genusns_94933c_gbp",
+      "unitAmount": 199,
+      "currency": "gbp",
+      "url": "https://genusns.com/g/94933c",
+      "created": true
+    },
+    "981003": {
+      "id": "981003",
+      "digest": "981003df5733981a",
+      "productId": "genusns_981003",
+      "priceId": "price_1UBWib6MQAjxm2yoygJvDzPD",
+      "lookupKey": "genusns_981003_gbp",
+      "unitAmount": 199,
+      "currency": "gbp",
+      "url": "https://genusns.com/g/981003",
+      "created": true
+    },
+    "9DF6D5": {
+      "id": "9DF6D5",
+      "digest": "9df6d5a7ac021e58",
+      "productId": "genusns_9df6d5",
+      "priceId": "price_1UBWic6MQAjxm2yoGf8WkyrW",
+      "lookupKey": "genusns_9df6d5_gbp",
+      "unitAmount": 199,
+      "currency": "gbp",
+      "url": "https://genusns.com/g/9df6d5",
+      "created": true
+    },
+    "AD196B": {
+      "id": "AD196B",
+      "digest": "ad196bad94813392",
+      "productId": "genusns_ad196b",
+      "priceId": "price_1UBWic6MQAjxm2yogL7ed4mB",
+      "lookupKey": "genusns_ad196b_gbp",
+      "unitAmount": 199,
+      "currency": "gbp",
+      "url": "https://genusns.com/g/ad196b",
+      "created": true
+    },
+    "DD7788": {
+      "id": "DD7788",
+      "digest": "dd77883ded9b3a36",
+      "productId": "genusns_dd7788",
+      "priceId": "price_1UBWid6MQAjxm2yoiEEqR07L",
+      "lookupKey": "genusns_dd7788_gbp",
+      "unitAmount": 199,
+      "currency": "gbp",
+      "url": "https://genusns.com/g/dd7788",
+      "created": true
+    },
+    "FA4D01": {
+      "id": "FA4D01",
+      "digest": "fa4d0141afbb8ae4",
+      "productId": "genusns_fa4d01",
+      "priceId": "price_1UBWie6MQAjxm2yoJ7iv9JCp",
+      "lookupKey": "genusns_fa4d01_gbp",
+      "unitAmount": 199,
+      "currency": "gbp",
+      "url": "https://genusns.com/g/fa4d01",
+      "created": true
     }
   }
 }
