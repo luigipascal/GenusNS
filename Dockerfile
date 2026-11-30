@@ -20,7 +20,7 @@ RUN NODE_ENV=development pnpm install --frozen-lockfile \
   && NODE_ENV=development pnpm rebuild sharp
 COPY . .
 # Do not bake secrets into the image
-RUN rm -f .env .env.local apps/web/.env apps/web/.env.local || true
+RUN rm -f .env .env.* apps/web/.env apps/web/.env.* || true
 ENV NEXT_TELEMETRY_DISABLED=1
 RUN NODE_ENV=production pnpm --filter @genusns/web build
 

@@ -6,6 +6,7 @@
     "dev": "next dev --port 3456",
     "build": "next build",
     "start": "next start --hostname 0.0.0.0 --port 3000",
+    "test": "node --experimental-strip-types --test src/lib/newsletterUnsub.test.ts",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "lint": "next lint"
   },
