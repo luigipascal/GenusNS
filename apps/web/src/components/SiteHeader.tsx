@@ -15,7 +15,16 @@ export function SiteHeader() {
       <Link href="/" className={`${styles.mark} mono`}>
         GENUS//NS
       </Link>
-      <nav className={`${styles.nav} mono`} aria-label="Site">
+      <nav className={`${styles.nav} mono`} aria-label="Site" style={{ flexWrap: "wrap" }}>
+        <a
+          href="https://www.youtube.com/@genusns/live"
+          rel="noopener noreferrer"
+          target="_blank"
+          style={{ color: "var(--gns-field-teal)", fontWeight: 700, whiteSpace: "nowrap" }}
+          title="Listen to GENUS//NS Radio on YouTube"
+        >
+          Live Radio 24/7
+        </a>
         {LINKS.map((l) => (
           <Link key={l.href} href={l.href}>
             {l.label}
