@@ -141,6 +141,7 @@ export function CatalogueClient() {
           <span>Catalogue</span>
         </p>
         <nav className={`${styles.nav} mono`}>
+          <a href="https://rondanini.com/shop?category=music&q=GENUS">Rondanini Store</a>
           <Link href="/registry">Registry map</Link>
           <Link href="/about">About</Link>
           <a href={LEGAL.forumUrl} rel="noopener noreferrer" target="_blank">
