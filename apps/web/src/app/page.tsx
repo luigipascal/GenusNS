@@ -103,12 +103,15 @@ export default function HomePage() {
         PUBLISHED UNDER 0DB_LABS
       </p>
       <nav className={styles.actions} data-show={stage >= 4}>
+        <a href="https://rondanini.com/shop?category=music&q=GENUS" className={styles.action}>
+          SHOP
+        </a>
         <Link href="/catalogue" className={styles.action}>
           CATALOGUE
         </Link>
-        <Link href="/catalogue#set-20" className={styles.action}>
+        <a href="https://rondanini.com/shop?category=music&product=genus-set-20" className={styles.action}>
           A SET OF 20 — £24.99
-        </Link>
+        </a>
         <Link href="/registry" className={styles.action}>
           ENTER THE REGISTRY
         </Link>

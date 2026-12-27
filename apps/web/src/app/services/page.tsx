@@ -70,7 +70,7 @@ export default function ServicesPage() {
 
       <ul className={styles.stages}>
         {SERVICES.map((s) => (
-          <li key={s.id}>
+          <li key={s.id} id={s.id}>
             <h2 className="mono">{s.name.toUpperCase()}</h2>
             <p>{s.blurb}</p>
             <p className="mono" style={{ marginTop: "0.75rem", opacity: 0.7 }}>

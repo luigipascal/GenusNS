@@ -25,6 +25,7 @@ export function SiteHeader() {
         >
           Live Radio 24/7
         </a>
+        <a href="https://rondanini.com/shop?category=music&q=GENUS">Shop</a>
         {LINKS.map((l) => (
           <Link key={l.href} href={l.href}>
             {l.label}

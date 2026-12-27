@@ -23,6 +23,7 @@ export function SiteFooter() {
       <NewsletterForm idPrefix="footer" variant="footer" />
 
       <nav className={styles.legal} aria-label="Legal">
+        <a href="https://rondanini.com/shop?category=music&q=GENUS">Rondanini Store</a>
         <Link href="/catalogue">Catalogue</Link>
         <Link href="/registry">Registry</Link>
         <Link href="/podcast">Podcast</Link>
