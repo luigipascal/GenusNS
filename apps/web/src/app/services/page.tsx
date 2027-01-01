@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { LEGAL } from "@/lib/legal";
 import styles from "../doc.module.css";
 
 const SERVICES = [
@@ -65,7 +66,7 @@ export default function ServicesPage() {
       <p className={styles.lede}>
         Commission work around the GENUS//NS experiment. Payments via Stripe.
         Delivery is coordinated by Neural Syntax / Rondanini Publishing Ltd t/a
-        0dB_Labs.
+        {LEGAL.registeredLabel}.
       </p>
 
       <ul className={styles.stages}>
