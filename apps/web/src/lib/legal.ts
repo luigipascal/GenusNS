@@ -20,6 +20,10 @@ export const LEGAL = {
   artist: "GENUS//NS",
   operator: "Neural Syntax",
   label: "0dB_Labs",
+  /** Public-facing branding only; preserve label and tradingAs for records and metadata. */
+  registeredLabel: "0dB_Labs®",
+  trademarkNotice:
+    "0dB_Labs and 0dB Labs are UK registered trade marks of Rondanini Publishing Ltd (UK00004457366, classes 9 and 41).",
 } as const;
 
 export function companyRegistrationLine(): string {
