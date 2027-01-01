@@ -12,11 +12,11 @@ export function SiteFooter() {
         <p className={styles.brand}>
           <span className="mono">{LEGAL.artist}</span>
           <span aria-hidden="true"> · </span>
-          <span>{LEGAL.imprint}</span>
+          <span>{LEGAL.companyName} t/a {LEGAL.registeredLabel}</span>
         </p>
         <p className={styles.roles}>
           Artist {LEGAL.artist} · Operator {LEGAL.operator} · Label{" "}
-          {LEGAL.label}
+          {LEGAL.registeredLabel}
         </p>
       </div>
 
@@ -45,6 +45,7 @@ export function SiteFooter() {
       <p className={styles.copy}>
         © {year} {LEGAL.companyName}. {LEGAL.imprint}.
       </p>
+      <p className={styles.copy}>{LEGAL.trademarkNotice}</p>
       <p className={styles.reg}>{companyRegistrationLine()}</p>
     </footer>
   );
