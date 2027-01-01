@@ -83,7 +83,7 @@ export default function HomePage() {
         GENUS//NS
       </p>
       <p className={`${styles.imprint} mono`} data-show={stage >= 1}>
-        RONDANINI PUBLISHING LTD T/A 0DB_LABS
+        RONDANINI PUBLISHING LTD T/A {LEGAL.registeredLabel}
       </p>
       <div
         className={styles.structure}
@@ -100,7 +100,7 @@ export default function HomePage() {
         <br />
         IN COMPUTATIONAL MUSICAL TAXONOMY
         <br />
-        PUBLISHED UNDER 0DB_LABS
+        PUBLISHED UNDER {LEGAL.registeredLabel}
       </p>
       <nav className={styles.actions} data-show={stage >= 4}>
         <Link href="/catalogue" className={styles.action}>
