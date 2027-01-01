@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { LEGAL } from "@/lib/legal";
 import styles from "../doc.module.css";
 
 export default function TransparencyPage() {
@@ -65,7 +66,7 @@ export default function TransparencyPage() {
         are not claimed by default; master-side distribution revenue may still
         be collected. See Privacy / Terms and the TRACE rights blocks for
         project policy language. Publisher: Rondanini Publishing Ltd t/a
-        0dB_Labs.
+        {LEGAL.registeredLabel}.
       </p>
     </main>
   );

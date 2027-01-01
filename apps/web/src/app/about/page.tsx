@@ -20,7 +20,7 @@ export default function AboutPage() {
       <h1>Site description</h1>
       <p className={styles.lede}>
         GENUS//NS is the public face of a computational music experiment operated
-        by Neural Syntax and published by {LEGAL.tradingAs}. The legal publisher
+        by Neural Syntax and published by {LEGAL.registeredLabel}. The legal publisher
         is <strong>{LEGAL.imprint}</strong>. It is not a streaming clone and not
         a record-label brochure. It is a registry of invented musical species —
         each with a formal genome, a living interface, and a clear record of
@@ -50,7 +50,7 @@ export default function AboutPage() {
             <strong>Genus</strong> is the desktop laboratory.{" "}
             <strong>GENUS//NS</strong> is the artist and public experiment.{" "}
             <strong>Neural Syntax</strong> is the operator.{" "}
-            <strong>{LEGAL.tradingAs}</strong> is the label. The company behind
+            <strong>{LEGAL.registeredLabel}</strong> is the label. The company behind
             the imprint is <strong>{LEGAL.companyName}</strong> (No.{" "}
             {LEGAL.companyNo}).
           </p>
@@ -66,6 +66,8 @@ export default function AboutPage() {
           </p>
         </div>
       </section>
+
+      <p className={styles.footNote}>{LEGAL.trademarkNotice}</p>
 
       <p className={styles.footNote}>
         Tagline: music for genres that do not exist yet. Privacy and Terms follow

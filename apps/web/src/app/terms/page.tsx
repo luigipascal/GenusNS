@@ -70,6 +70,7 @@ export default function TermsPage() {
             commercially without our prior written permission, except as allowed
             by applicable law.
           </p>
+          <p>{LEGAL.trademarkNotice}</p>
           <p>
             Composition authorship and master-side revenue for individual
             releases are recorded per work under the GENUS//NS rights policy.
